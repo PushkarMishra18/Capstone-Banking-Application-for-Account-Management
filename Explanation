@@ -1,0 +1,12 @@
+This is a menu-driven banking application made using Java fundamentals.
+The Account class stores account data like name, balance, email and phone.
+Users can deposit, withdraw, view account details, and update contact information.
+Each new account receives an automatic unique account number.
+The BankingApp class handles all user input using Scanner.
+Multiple accounts are stored inside an array.
+The application uses decision-making and loops to run menu options repeatedly.
+Deposit and withdrawal operations include validation for safety.
+The contact update option changes email and phone together.
+The Main class only starts the program by calling the menu method.
+Packages are used to separate logic and provide better organization.
+The project demonstrates Java concepts like arrays, classes, objects, and methods.
